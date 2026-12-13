@@ -801,3 +801,13 @@ Q4 2028 - NQ-MEM 3.0
   <a href="https://github.com/quenne-ai/nqmem/issues">Issues</a> •
   <a href="https://github.com/quenne-ai/nqmem/discussions">Discussions</a>
 </p>
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. EXECUTIVE SUMMARY`
+2. `2. TECHNICAL SPECIFICATIONS`
+3. `3. TECHNICAL ARCHITECTURE AND IMPLEMENTATION`
+4. `4. WHITEPAPER`
+5. `5. COMPLETE PROJECT PACKAGE`
